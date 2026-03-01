@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Split</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1 class="title">split</h1>
+
+    <div class="modes">
+      <button class="mode-btn active" data-mode="a">
+        <span class="input-label">100%</span>
+        <span class="arrow">→</span>
+        <span class="output-label">90% + 10%</span>
+      </button>
+      <button class="mode-btn" data-mode="b">
+        <span class="input-label">90%</span>
+        <span class="arrow">→</span>
+        <span class="output-label">10% + 100%</span>
+      </button>
+    </div>
+
+    <div class="input-row">
+      <input type="number" id="valueInput" placeholder="enter value" />
+    </div>
+
+    <div class="result" id="result">
+      <div class="result-item" id="r1">—</div>
+      <div class="plus">+</div>
+      <div class="result-item" id="r2">—</div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
