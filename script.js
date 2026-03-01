@@ -41,8 +41,8 @@ function calculate() {
   } else {
     // input is the "90%" → give back 10% and 100%
     const full = val / 0.9;
-    a = full * 0.1;
-    b = full;
+    b = full * 0.1;
+    a = full;
   }
 
   r1.textContent = fmt(a);
